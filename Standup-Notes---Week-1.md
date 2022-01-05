@@ -11,4 +11,6 @@ Zach - I reviewed the lecture recording of the previous day (which I missed due 
 
 Ivo - Successfully activated email address, after that downloaded the Discord app due to troubles in browser. However, couldn't find the link to rejoining the page. Today will learn about Gradle.
 
-Ian - I successfully set up my work environment and began experimenting with git hub. I was able to clone the online repository but I was unable to link to it and add, commit and push changes. I will experiment more, do some independent research and solve that issue. Further I will look through the learning objectives of the day and make sure that I internalize the concepts. 
+Ian - I successfully set up my work environment and began experimenting with git hub. I was able to clone the online repository but I was unable to link to it and add, commit and push changes. I will experiment more, do some independent research and solve that issue. Further I will look through the learning objectives of the day and make sure that I internalize the concepts.
+
+Mahad - Yesterday learned about git and some of the different functions associated with it such as pull, add, push, etc. Today I'm going to continue to learn about Java and work with git.
