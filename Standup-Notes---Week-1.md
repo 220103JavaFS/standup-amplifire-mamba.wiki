@@ -6,3 +6,5 @@ Bobby - Yesterday I went through orientation and listened to a lecture on the So
 Bobby - Yesterday I learned about Git and GitHub and practiced with them both. I then met my Scrum team and worked to collectively update a document using git. I ended the day by learning about Java and programming languages in general. Today I'm going to continue to listen to the lectures and take notes.
 
 Zach - I reviewed the lecture recording of the previous day (which I missed due to technical issues), I learned about Git, and met my Scrum team. After the lectures, I will learn more about Git so I don't feel quite as overwhelmed as before.
+
+Ivo - Successfully activated email address, after that downloaded the Discord app due to troubles in browser. However, couldn't find the link to rejoining the page. Today will learn about Gradle.
