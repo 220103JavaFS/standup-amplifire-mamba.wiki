@@ -1,3 +1,6 @@
 1/4/22
 
 Bobby - Yesterday I went through orientation and listened to a lecture on the Software Development Lifecycle. Today I'm going to learn about git and Java and also meet my Scrum team.
+
+1/5/22
+Bobby - Yesterday I learned about Git and GitHub and practiced with them both. I then met my Scrum team and worked to collectively update a document using git. I ended the day by learning about Java and programming languages in general. Today I'm going to continue to listen to the lectures and take notes.
