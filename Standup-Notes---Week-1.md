@@ -21,3 +21,5 @@ Mahad - Yesterday learned about git and some of the different functions associat
 Ivo - After being overwhelmed by the project assignment, started with a rough general description of the class structure necessary for implementing the "Banking app". Also continued to examine how Git works.
 
 Bobby - (Yesterday) Learned more about Java, getting into some of the nitty gritty about how constructors work. I also practiced more with Git, making my own test repository and playing around with it. Also started thinking about what I wanted to do for my first project, but didn't come to a conclusion on that yet. (Today) I'm going to finalize the topic for my project, probably won't start doing any actual code yet though. I'm also going to keep learning about Java and practicing with git.
+
+Zach - Yesterday I attended the lectures about Java and reviewed the requirements of Project 0. After training, I created a Kanban board on Github to help keep me organized while I work on the project. Today I am going to continue attending the lectures and afterwards, I am going to start creating rudimentary code for Project 0.
