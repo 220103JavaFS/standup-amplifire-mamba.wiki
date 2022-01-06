@@ -18,4 +18,4 @@ Mahad - Yesterday learned about git and some of the different functions associat
 
 1/6/22
 
-Ivo - After being overwhelmed by the project assignment started with a rough general description of the class structure necessary for implementing the "Banking app". Also continued to examine how Git works.
+Ivo - After being overwhelmed by the project assignment, started with a rough general description of the class structure necessary for implementing the "Banking app". Also continued to examine how Git works.
