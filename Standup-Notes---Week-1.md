@@ -25,3 +25,7 @@ Bobby - (Yesterday) Learned more about Java, getting into some of the nitty grit
 Zach - Yesterday I attended the lectures about Java and reviewed the requirements of Project 0. After training, I created a Kanban board on Github to help keep me organized while I work on the project. Today I am going to continue attending the lectures and afterwards, I am going to start creating rudimentary code for Project 0.
 
 Mahad - Absent
+
+1/7/2022 
+
+Ivo - Yesterday I learned more about object inheritance, access modifiers, strings in java, as well as 'throwables'. I also cloned 'project0' on my computer and continued with planning on the object schema for it.
