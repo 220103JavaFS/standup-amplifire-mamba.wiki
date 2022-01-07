@@ -29,3 +29,5 @@ Mahad - Absent
 1/7/2022 
 
 Ivo - Yesterday I learned more about object inheritance, access modifiers, strings in java, as well as 'throwables'. I also cloned 'project0' on my computer and continued with planning on the object schema for it. Today I'll attend the lectures and after that and during the weekend I'll continue working on "project0".
+
+Bobby - (Yesterday) I got into some of the more specific things in Java, taking a look at control flow, strings and then throwables, etc. Also attended another group's final presentation which was interesting. (Today) I'm going to continue learning and taking notes and also make sure to enter in my timecard for the week.
