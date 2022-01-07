@@ -26,6 +26,8 @@ Zach - Yesterday I attended the lectures about Java and reviewed the requirement
 
 Mahad - Absent
 
+Ian - Yesterday I leaned how to build a class and how to instantiate that class using constructors. Today I am going to think more on these topics and internalize them. 
+
 1/7/2022 
 
 Ivo - Yesterday I learned more about object inheritance, access modifiers, strings in java, as well as 'throwables'. I also cloned 'project0' on my computer and continued with planning on the object schema for it. Today I'll attend the lectures and after that and during the weekend I'll continue working on "project0".
@@ -33,3 +35,5 @@ Ivo - Yesterday I learned more about object inheritance, access modifiers, strin
 Bobby - (Yesterday) I got into some of the more specific things in Java, taking a look at control flow, strings and then throwables, etc. Also attended another group's final presentation which was interesting. (Today) I'm going to continue learning and taking notes and also make sure to enter in my timecard for the week.
 
 Zach - Yesterday I learned more about Java. A lot of it was review but I did learn a lot of new information about how Java manages memory, about Errors and Exceptions, and about the StringBuilder and StringBuffer classes. After work, I drew on what I already knew about the JDBC (which admittedly is somewhat limited) and started designing the database for Project0. Today I'm going to listen to the lecture and try to finish designing the database.
+
+Ian - Yesterday I about encapsulation, using access modifiers. I learned about The Stack, The Heap, and the String Pool. I learned about errors and exceptions. I learned about the String, StringBuilder and StringBuffer classes. Today I am going to start building an Anki flashcard deck so I can memorize all of the new terms that I am learning. Also I am going to draft the outline of project 0. 
