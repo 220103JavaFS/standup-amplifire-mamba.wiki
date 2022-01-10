@@ -1,0 +1,3 @@
+1/10/22
+
+Bobby - (On Friday) I continued training in Java by learning about abstract classes and interfaces, as well as how to catch exceptions using a try/catch/finally block. We also took a deep dive into the Collection Framework in Java, going over the different types of built-in data structures that Java offers. Finally, we took a more conceptual look at creating a program by learning about 3-way architecture. (Over the weekend) I officially started work on my project, creating about 6 different classes with some basic functionality. (Today) I'm going to continue to learn and take notes and also keep preparing for the first QC this afternoon.
