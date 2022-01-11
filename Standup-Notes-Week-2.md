@@ -8,6 +8,8 @@ Zach - On Friday I attended the lectures and in particular, I learned a lot abou
 
 Mahad - On Friday I was able to fully understand the four pillars of Object Oriented Programming. I was also able to learn about lists and the different classes with the sets. Along with that, I was exposed to try/catch blocks and how to handle expected exceptions from the software. Today we will have QC and I am looking forward to see how I will do with that. There is also an exercise which I am a little nervous about, but I am optimistic. I also hope to learn more about Java today and expand my knowledge with it.
 
+Ian - Missed standup because of a Dr. appointment.
+
 1/11/22
 
 Ivo - Yesterday I had problems with the IntelliJ editor. My team helped  with those. During the QC I didn't do my best - it turned out I have a serious gap in the understanding of how abstract classes work. I had trouble understanding the exercise that Tim gave as for the day. After a one-on-one with him I think that at least I was able to comprehend the goal, but am very slow with the implementation. Concequently I am nowhere near completion. As the only exposure I've had to coding was with Python, I find Java very difficult. Again I wasn't able to work on project0. Today I am looking forward to the one-on-one to try and improve my understanding of OOP. After classes I hope to be able to do some work on project0.
