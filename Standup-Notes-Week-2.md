@@ -19,3 +19,7 @@ Bobby - (Yesterday) I worked most of the morning to complete the given assignmen
 Zach - Yesterday I listened to the lecture about Javalin and I set up my account on Postman.  After training, I realized that for the assignment given by Tim, my set implementation was too complicated, so I simplified it. Today, I'm going to have my one-on-one interview w/ Tim, and then listen to the lecture. Starting this week, almost all the content being taught will be new to me, so I'm pretty excited.
 
 Mahad - Yesterday I learned about Javalin and set up Postman on my computer. I took some time to revise week one's material before the QC meeting. Thereafter, I spent more time than I should have working on the Exercise for today's 1-1 meeting with Tim. I hope to do good with answering his questions today and to work on project0 some more after. 
+
+1/12/22
+
+Ivo - Yesterday morning I attended the lecture on JSON and after that I worked on the exercise that Tim gave us on Monday. After the workday was over I had planned to work on project0 but could not do that due to unexpected unrelated events. Today after lecturs as well as all remaining days by end of week I must review and understand the Javlin/JSON functionalities, as Tim told me that without them, project0 cannot be successfully implemented and will not pass on axamination day.
