@@ -29,3 +29,7 @@ Bobby - Learned in the morning about Json and got ready for my one-on-one after 
 Zach - Yesterday I learned about JSON from the lectures, and then did my one-on-one with Tim. The one-on-one was pretty quick, and I had the rest of the training day to start working on Project0. I finished designing the database and I started writing the basic classes for the project. Today, I'm going to listen to the lectures and write basic SQL code to create the database. Since I don't know how to create a database yet (and I don't know if I'll learn that today), I'll write SQL code in a text editor.
 
 Mahad - Yesterday I learned about the JSON data structure and how it is used all throughout the internet. I also revised the material from week 1 for my 1-1 with Tim. Thereafter, I further designed project0 and made the decision to start the project on the weekend, after I obtain all of the necessary knowledge to complete it. I am really looking forward to learning about SQL today because I have actually found it cool to work with the language in the past, so it will be nice to further expand my knowledge in it. 
+
+1/13/22
+
+Ivo - Yesterday I attended the lecture on SQL and Dbeaver. After that I tried reviewing Javalin and JSON which are still not very clear. Today before our SCRUM meeting I did the quiz. After lectures I plan to continue reviewing the Javling and Jason controller layer.
