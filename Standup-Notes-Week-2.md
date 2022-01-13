@@ -31,4 +31,7 @@ Zach - Yesterday I learned about JSON from the lectures, and then did my one-on-
 Mahad - Yesterday I learned about the JSON data structure and how it is used all throughout the internet. I also revised the material from week 1 for my 1-1 with Tim. Thereafter, I further designed project0 and made the decision to start the project on the weekend, after I obtain all of the necessary knowledge to complete it. I am really looking forward to learning about SQL today because I have actually found it cool to work with the language in the past, so it will be nice to further expand my knowledge in it. 
 
 1/13/22
+
 Bobby - Yesterday was a long lecture day, so lots of note taking. After work I started to play around with SQL commands in DBeaver on my own. Today I'm hoping to learn how to interact with a database through my Javalin app so I can start working on data persistence for my project. I also plan on taking the Java quiz today if time allows.
+
+Zach - Yesterday, I learned about SQL and its different dialects and sublanguages. After that, I learned how to create a database in AWS, and how to connect to it via DBeaver. Today I plan on listening to the lectures and work a little more on Project0. I'm hoping we learn how to connect Intellij to my database. I feel like if I can learn that I'll be able to make a lot of progress.
