@@ -32,4 +32,9 @@ Mahad - Yesterday I learned about the JSON data structure and how it is used all
 
 1/13/22
 
-Ivo - Yesterday I attended the lecture on SQL and Dbeaver. After that I tried reviewing Javalin and JSON which are still not very clear. Today before our SCRUM meeting I did the quiz. After lectures I plan to continue reviewing the Javling and Jason controller layer.
+Bobby - Yesterday was a long lecture day, so lots of note taking. After work I started to play around with SQL commands in DBeaver on my own. Today I'm hoping to learn how to interact with a database through my Javalin app so I can start working on data persistence for my project. I also plan on taking the Java quiz today if time allows.
+
+Zach - Yesterday, I learned about SQL and its different dialects and sublanguages. After that, I learned how to create a database in AWS, and how to connect to it via DBeaver. Today I plan on listening to the lectures and work a little more on Project0. I'm hoping we learn how to connect Intellij to my database. I feel like if I can learn that I'll be able to make a lot of progress.
+
+Ivo - Yesterday I attended the lecture on SQL and Dbeaver. After that I tried reviewing Javalin and JSON which I am still struggling to comprehend. Today before our SCRUM meeting I did the quiz. After lectures I plan to continue reviewing the Javling and Jason controller layer.
+
