@@ -39,5 +39,8 @@ Zach - Yesterday, I learned about SQL and its different dialects and sublanguage
 Ivo - Yesterday I attended the lecture on SQL and Dbeaver. After that I tried reviewing Javalin and JSON which I am still struggling to comprehend. Today before our SCRUM meeting I did the quiz. After lectures I plan to continue reviewing the Javling and Jason controller layer.
 
 1/14/22
+
 Ivo - Yesterday after the lectures on SQL i continued reviewing the Javalin framework with Jason. Today I am very much looking forward the application 3-layered demo that Tim promised. In the evening and continuing through the long weekend I'll work on project0.
+
+Bobby - Yesterday was a huge SQL overload. I just tried to take it all in, I have little to no SQL experience so I was getting a little overwhelmed. After the lectures I worked a little bit more on my project, I'm starting to see the light at the end of the tunnel now. On the weekend I plan on practicing A LOT with SQL to get comfortable with it and to basically finish my project.
 
