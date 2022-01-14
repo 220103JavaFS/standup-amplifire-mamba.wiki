@@ -44,3 +44,4 @@ Ivo - Yesterday after the lectures on SQL i continued reviewing the Javalin fram
 
 Bobby - Yesterday was a huge SQL overload. I just tried to take it all in, I have little to no SQL experience so I was getting a little overwhelmed. After the lectures I worked a little bit more on my project, I'm starting to see the light at the end of the tunnel now. On the weekend I plan on practicing A LOT with SQL to get comfortable with it and to basically finish my project.
 
+Zach - Yesterday I learned more about SQL and about functions, normalizations, and joins. Today I'm going to listen to the lectures and follow the demo. The demo is going to be very useful to my project because I'm currently at a bit of a standstill where I don't know what else to do until I learn how to get Intellij connected with the database. This weekend, since I'll have learned everything I need for the project, I'm going to try and get as much of the project done as I can.
