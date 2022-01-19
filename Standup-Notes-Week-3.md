@@ -7,3 +7,11 @@ Zach - I worked on the project over the long weekend. I was able to implement al
 Mahad - Over the weekend, I really started to work on Project0. I spent too much time studying week 2's materials, but after that I spent even more time working on my database, whereafter I left little to no time working on my Java application. I was able to connect my Java application to my database and send requests through Postman. I've implemented 2 methods, but I must implement some more so that I may update, create and delete records in my database. 
 
 Ian - Over the weekend I spent my time working on project0. The three layers of architecture are there, with placeholders for all of the functionality that I want. Much of the functionality needs to be filled in, but a solid 1/4 is there. I feel ill over the weekend so I wasn't able to get as much done as I wanted. But today I plan on attending lecture and then spending the evening working on the project as much of it as possible. 
+
+Ivo - Over the weekend I spent an inordinate amount of time reviewing the study materials and then fixing stupud errors in my code for project0. As a result I am running behind schedule.
+
+
+1/18/2022
+
+Ivo - Yesterday I finally managed to fix some coding errors and was able to finally implement the most basic functionality of project0. Today will be a very, very long day for me...
+
