@@ -11,7 +11,13 @@ Ian - Over the weekend I spent my time working on project0. The three layers of 
 Ivo - Over the weekend I spent an inordinate amount of time reviewing the study materials and then fixing stupud errors in my code for project0. As a result I am running behind schedule.
 
 
-1/18/2022
+1/19/2022
 
 Ivo - Yesterday I finally managed to fix some coding errors and was able to finally implement the most basic functionality of project0. Today will be a very, very long day for me...
+
+Bobby - Yesterday I finished most of the business end of my project. I'm now going to really focus on the database. I know how my data should be structured and how the controller layers and service layers will manipulate things, but I need to make sure my DAO can effectively get the information out of an actual database.
+
+1/20/2022
+
+Skipped meeting today to present out Project0 projects.
 
