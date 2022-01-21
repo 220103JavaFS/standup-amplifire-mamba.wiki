@@ -27,4 +27,4 @@ Skipped meeting today to present out Project0 projects.
 
 Bobby - (Yesterday) Yesterday I put the finishing touches on my Project0 and presented it to the group. After that I spend the rest of the day listening about JavaScript classes. (Today) Now that Project0 is over I'm planning to go back and totally re-go over the notes from the past week. I have to admit my focus was a little divided between lectures and working on the project and I feel that I haven't absorbed the basic info about HTML and JavaScript nearly as well as I could have.
 
-Bobby - Yesterday after project presentations I attended the lectures. After that, I didn't really do anything. I just tried to decompress now that the project is over. Today I'm going to learn about the requirements for Project1 and listen to the lectures.
+Zach - Yesterday after project presentations I attended the lectures. After that, I didn't really do anything. I just tried to decompress now that the project is over. Today I'm going to learn about the requirements for Project1 and listen to the lectures.
