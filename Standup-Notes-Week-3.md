@@ -23,3 +23,6 @@ Zach - Yesterday I finished most of the business logic for my project. I also le
 
 Skipped meeting today to present out Project0 projects.
 
+1/21/2022
+
+Bobby - (Yesterday) Yesterday I put the finishing touches on my Project0 and presented it to the group. After that I spend the rest of the day listening about JavaScript classes. (Today) Now that Project0 is over I'm planning to go back and totally re-go over the notes from the past week. I have to admit my focus was a little divided between lectures and working on the project and I feel that I haven't absorbed the basic info about HTML and JavaScript nearly as well as I could have.
