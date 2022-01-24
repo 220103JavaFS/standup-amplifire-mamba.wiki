@@ -1,0 +1,3 @@
+1/24/22
+
+Bobby - (Over the weekend) Met with Mahad over the weekend and we finished creating our database for Project1. Furthermore, we did a little work on fleshing out what some of our backend model classes would look like (in terms of fields and handlers in the controller layer that will manipulate these fields). I also did some studying for the QC that we have at 2 PM today. (Today) I'm going to take the SQL quiz that was posted last week to cap of my studying that I did for QC. After the workday I'm going to try and get a little work done for the front end of Project1.
