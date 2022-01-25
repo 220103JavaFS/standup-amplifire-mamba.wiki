@@ -19,6 +19,8 @@ Bobby - Yesterday I finished most of the business end of my project. I'm now goi
 
 Zach - Yesterday I finished most of the business logic for my project. I also learned a lot about HTML and CSS. Today I'm going to finish the project and try to finish debugging the parts that still have issues.
 
+Ian - Yesterday I finished up the basic functionality of my project0, today I will trying to implement some bells and whistles like a sign up sheet for new customers, and flags that narrow certain functionality to certain groups of users. 
+
 1/20/2022
 
 Skipped meeting today to present out Project0 projects.
@@ -28,3 +30,5 @@ Skipped meeting today to present out Project0 projects.
 Bobby - (Yesterday) Yesterday I put the finishing touches on my Project0 and presented it to the group. After that I spend the rest of the day listening about JavaScript classes. (Today) Now that Project0 is over I'm planning to go back and totally re-go over the notes from the past week. I have to admit my focus was a little divided between lectures and working on the project and I feel that I haven't absorbed the basic info about HTML and JavaScript nearly as well as I could have.
 
 Zach - Yesterday after project presentations I attended the lectures. After that, I didn't really do anything. I just tried to decompress now that the project is over. Today I'm going to learn about the requirements for Project1 and listen to the lectures.
+
+Ian - Yesterday I presented my project, and then attended lectures. Over the weekend I plan on recovering, and getting a start of Project1. 
