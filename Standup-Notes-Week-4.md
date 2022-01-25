@@ -3,3 +3,9 @@
 Bobby - (Over the weekend) Met with Mahad over the weekend and we finished creating our database for Project1. Furthermore, we did a little work on fleshing out what some of our backend model classes would look like (in terms of fields and handlers in the controller layer that will manipulate these fields). I also did some studying for the QC that we have at 2 PM today. (Today) I'm going to take the SQL quiz that was posted last week to cap of my studying that I did for QC. After the workday I'm going to try and get a little work done for the front end of Project1.
 
 Zach - Over the weekend I did some studying for the QC interview today. Today, while everyone is doing their QC interviews I will work on the project with Ivo. Hopefully we will define what each of our responsibilities are. After work I will probably continue working on the project so Ivo and I can hopefully finish the project with time to spare. 
+
+Ivo - Over the weekend I was able only to review some of the lectures material. I created rough SQL script for project one. As a whole I wasted my time and probably will regret that later as the project 1 deadline looms.
+
+1/25/22
+
+Ivo - Yesterday I was caught by surprise by the QC. Turned out I had forgotten how to use the Scanner and lost a lot of time experimenting with how to read the imputs. In the evening I tried reviewing the testing procedures, introduced during the lecture that day. Can't say I feel very comfortable with implementing TDD. Given that for project1 the service and repo layers must be implemented with TDD - there are some interesting times ahead!
