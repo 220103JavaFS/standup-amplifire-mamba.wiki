@@ -8,4 +8,6 @@ Ivo - Over the weekend I was able only to review some of the lectures material. 
 
 1/25/22
 
-Ivo - Yesterday I was caught by surprise by the QC. Turned out I had forgotten how to use the Scanner and lost a lot of time experimenting with how to read the imputs. In the evening I tried reviewing the testing procedures, introduced during the lecture that day. Can't say I feel very comfortable with implementing TDD. Given that for project1 the service and repo layers must be implemented with TDD - there are some interesting times ahead!
+Ivo - Yesterday I was caught by surprise by the QC. Turned out I had forgotten how to use the Scanner and lost a lot of time experimenting with how to read the inputs. In the evening I tried reviewing the testing procedures, introduced during the lecture that day. Can't say I feel very comfortable with implementing TDD. Given that for project1 the service and repo layers must be implemented with TDD - there are some interesting times ahead!
+
+Zach - Yesterday after lectures I took the QC assessments and for the most part, I didn't have TOO much trouble with it. The Java assessment was pretty easy but the SQL one was pretty irritating. After that I did a little work on the project. I designed some of the back end and I created a simple kanban board to keep me organized.
