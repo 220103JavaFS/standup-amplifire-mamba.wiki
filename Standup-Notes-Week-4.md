@@ -17,3 +17,14 @@ Zach - Yesterday after lectures I took the QC assessments and for the most part,
 Bobby - Yesterday I listened to some lectures and took the assessment from QC. I really enjoyed the Java portion, however, the SQL portion gave me some issues. One of the biggest issues I ran into was not knowing certain functions like how to round numbers or get only certain characters from a string. I remember hearing that we weren't supposed to Google anything and I couldn't find these functions on the website given to us to use so I had to make due. I was able to get a good amount of work done putting the "bones" together for our Project1 back end.+
 
 Mahad - Yesterday QC had us take some assessments on Java and PostgreSQL. I feel as though I had aced the SQL portion, and one of the Java problems. However, the first Java problem really stumped me because I had a tough time trying to interpret the directions, which gave me limited time to pursue the third problem. Today I am looking forward the my one-on-one with Tim because I have done a lot of studying of week 2 & 3 materials. I am also looking forward to doing the paired programming with Bobby today because there is a lot I can learn from him. 
+
+1/26/22
+
+Bobby
+Pair-programming partner(s): Mahad
+Time spent as navigator: Not much time during the session (Mahad was having git troubles and wasn't able to pull the repository)
+Time spent as pilot: Most of the coding session (I had to do most of the coding because of git troubles)
+What did you work on: Created tests for two classes in our service layer and then created the logic for those classes to pass the tests
+What did you learn as a navigator: Unfortunately didn't have much time as the navigator
+What did you learn as a pilot: I found that saying out loud what I was doing was very helpful for actually deciding if what I was doing was necessary.
+Do you believe that this session was useful for your project? Why or why not: Yes it was very helpful, figuring out good tests was much easier as a team.
