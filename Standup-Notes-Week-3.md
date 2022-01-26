@@ -21,6 +21,8 @@ Zach - Yesterday I finished most of the business logic for my project. I also le
 
 Ian - Yesterday I finished up the basic functionality of my project0, today I will trying to implement some bells and whistles like a sign up sheet for new customers, and flags that narrow certain functionality to certain groups of users. 
 
+Mahad - Yesterday I had finished the business logic of all of my different functionalities. I had some issues with my server shutting down but thankfully after some long debugging, I was able to resolve the issue. Today I will work more on the project and hopefully finish the different routes meant to be run on Postman.
+
 1/20/2022
 
 Skipped meeting today to present out Project0 projects.
@@ -32,3 +34,5 @@ Bobby - (Yesterday) Yesterday I put the finishing touches on my Project0 and pre
 Zach - Yesterday after project presentations I attended the lectures. After that, I didn't really do anything. I just tried to decompress now that the project is over. Today I'm going to learn about the requirements for Project1 and listen to the lectures.
 
 Ian - Yesterday I presented my project, and then attended lectures. Over the weekend I plan on recovering, and getting a start of Project1. 
+
+Mahad - Yesterday I pushed my Project0 to GitHub, but I felt nauseous so I had to take the rest of the day off. Today I will do my Project0 demo and hopefully nothing breaks while I am presenting. 
