@@ -37,3 +37,6 @@ What did you work on: My partner and I worked on the Unit testing of our Project
 What did you learn as a navigator: I learned a whole lot from Bobby because he had more of an understanding of the backend where I was able to learn from him. Besides that, we were able to point out tests that the other may not have been thinking of and was able to give and take, making the code more efficient.
 What did you learn as a pilot: I was not able to be a pilot because of the reason above.
 Do you believe that this session was useful for your project? Why or why not: This session was really useful. Before this, I always thought that coding alone is so much better because your able to work with own logic without worrying about mixing, but I seen that having a pilot and navigator just allows you to correct your mistakes while coding, rather than having to spend time trying to debug your code after the fact.
+
+1/27/2022
+Ivo - Yesterday together with Zach we created the ServicesRequest layer and implemented the initial testing functionality for it. After lectures I reviewed some Git tutorials as I am having trouble understanding how to resolve merge conflicts.
