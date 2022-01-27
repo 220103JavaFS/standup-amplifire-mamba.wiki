@@ -38,5 +38,13 @@ What did you learn as a navigator: I learned a whole lot from Bobby because he h
 What did you learn as a pilot: I was not able to be a pilot because of the reason above.
 Do you believe that this session was useful for your project? Why or why not: This session was really useful. Before this, I always thought that coding alone is so much better because your able to work with own logic without worrying about mixing, but I seen that having a pilot and navigator just allows you to correct your mistakes while coding, rather than having to spend time trying to debug your code after the fact.
 
+Zach -
+Time spent as navigator: ~1.5 hours
+Time spent as pilot: ~1.5 hours
+What did you work on: I created all the classes that Ivo and I thought we would need, but I didn't implement any methods. It was mostly just to "outline" the project and help keep us organized. I also implemented some initial JUnit tests for LoginService, LoginDAO, and RequestDAO.
+What did you learn as a navigator: Since I was able to take a step back and watch Ivo code, I learned a lot about how the code should be structured. Seeing Ivo implement the DAO layer also helped cement the concepts of SQL and connect to the database.
+What did you learn as a pilot: I learned how to implement JUnit tests and I got practical experience creating a webpage and connecting it to my Java code/server.
+Do you believe that this session was useful for your project? Why or why not: I learned that Ivo and I are good at very different things so having one person code and the other person guide helped code become more robust than it would have been with just one of us. It also helped us learn programming concepts that we were having trouble with.
+
 1/27/2022
 Ivo - Yesterday together with Zach we created the ServicesRequest layer and implemented the initial testing functionality for it. After lectures I reviewed some Git tutorials as I am having trouble understanding how to resolve merge conflicts.
