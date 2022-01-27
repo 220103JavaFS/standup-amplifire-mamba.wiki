@@ -28,3 +28,12 @@ What did you work on: Created tests for two classes in our service layer and the
 What did you learn as a navigator: Unfortunately didn't have much time as the navigator
 What did you learn as a pilot: I found that saying out loud what I was doing was very helpful for actually deciding if what I was doing was necessary.
 Do you believe that this session was useful for your project? Why or why not: Yes it was very helpful, figuring out good tests was much easier as a team.
+
+Mahad - 
+Pair-programming partner(s): Bobby
+Time spent as navigator: Most of the time because of the fact that my gradle or IDE seemed to be corrupted (was resolved afterwards when I was able to reinstall IntelliJ). 
+Time spent as pilot: None because Gradle was not able to build on my IDE.
+What did you work on: My partner and I worked on the Unit testing of our Project1. We had a very successful testing session and were able to test the logic in our Repos and Controller layers. 
+What did you learn as a navigator: I learned a whole lot from Bobby because he had more of an understanding of the backend where I was able to learn from him. Besides that, we were able to point out tests that the other may not have been thinking of and was able to give and take, making the code more efficient.
+What did you learn as a pilot: I was not able to be a pilot because of the reason above.
+Do you believe that this session was useful for your project? Why or why not: This session was really useful. Before this, I always thought that coding alone is so much better because your able to work with own logic without worrying about mixing, but I seen that having a pilot and navigator just allows you to correct your mistakes while coding, rather than having to spend time trying to debug your code after the fact.
