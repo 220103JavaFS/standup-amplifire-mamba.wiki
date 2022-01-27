@@ -48,3 +48,5 @@ Do you believe that this session was useful for your project? Why or why not: I 
 
 1/27/2022
 Ivo - Yesterday together with Zach we created the ServicesRequest layer and implemented the initial testing functionality for it. After lectures I reviewed some Git tutorials as I am having trouble understanding how to resolve merge conflicts.
+
+Zach - Between lectures Ivo and I got some more work done on the project. Ivo implemented some tests since he was having some trouble with those and I guided him which allowed me to learn more about them as well. After work, I installed and set up Docker for the lectures/demos today.
