@@ -50,3 +50,5 @@ Do you believe that this session was useful for your project? Why or why not: I 
 Ivo - Yesterday together with Zach we created the ServicesRequest layer and implemented the initial testing functionality for it. After lectures I reviewed some Git tutorials as I am having trouble understanding how to resolve merge conflicts.
 
 Zach - Between lectures Ivo and I got some more work done on the project. Ivo implemented some tests since he was having some trouble with those and I guided him which allowed me to learn more about them as well. After work, I installed and set up Docker for the lectures/demos today.
+
+Bobby - (Yesterday) Finally got some good work done on the front end of Project1. Create the html and js files for the login page, which also has complete functionality in the controller and service layers of the backend. Also created model classes needed for the Reimbursements themselves. Started writing some unit tests for the ReimbursementService class. (Today) Will hopefully finish the service layer and can start work on DAO layers tests and logic.
