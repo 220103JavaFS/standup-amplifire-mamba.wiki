@@ -52,3 +52,6 @@ Ivo - Yesterday together with Zach we created the ServicesRequest layer and impl
 Zach - Between lectures Ivo and I got some more work done on the project. Ivo implemented some tests since he was having some trouble with those and I guided him which allowed me to learn more about them as well. After work, I installed and set up Docker for the lectures/demos today.
 
 Bobby - (Yesterday) Finally got some good work done on the front end of Project1. Create the html and js files for the login page, which also has complete functionality in the controller and service layers of the backend. Also created model classes needed for the Reimbursements themselves. Started writing some unit tests for the ReimbursementService class. (Today) Will hopefully finish the service layer and can start work on DAO layers tests and logic.
+
+1/28/2022
+Ivo - Yesterday I attended the lectures and demos on Docker containers and EC2. My container builds were very, very slow and I was not able to do all the procedures as Tim was demonstrating them. I am looking forward to the weekend to finally get some work done on project1 - so far Zach has carried the whole burden.
