@@ -54,4 +54,7 @@ Zach - Between lectures Ivo and I got some more work done on the project. Ivo im
 Bobby - (Yesterday) Finally got some good work done on the front end of Project1. Create the html and js files for the login page, which also has complete functionality in the controller and service layers of the backend. Also created model classes needed for the Reimbursements themselves. Started writing some unit tests for the ReimbursementService class. (Today) Will hopefully finish the service layer and can start work on DAO layers tests and logic.
 
 1/28/2022
+
 Ivo - Yesterday I attended the lectures and demos on Docker containers and EC2. My container builds were very, very slow and I was not able to do all the procedures as Tim was demonstrating them. I am looking forward to the weekend to finally get some work done on project1 - so far Zach has carried the whole burden.
+
+Bobby - (Yesterday) Figured it would be best to finish the service layer during our next group coding session so decided to get a jump on controller layer logic in the back end. Also had an issue in the front end with submitting form data. We had initially put submit buttons within the form tags of the html page so decided to move buttons to the outside of the form elements to handle submission. (Today) Going to listen to lectures and hopefully get some work in for the Project.
