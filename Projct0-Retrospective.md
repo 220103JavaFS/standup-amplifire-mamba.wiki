@@ -15,3 +15,9 @@ As this is my first project in object oriented programming I decided to create t
 
 I am a bit sorry that I didn't have another weekend to work on the project. I would like to have had completed all the functionalities and thus to have experimented and learned more.
 I am afraid that going forward this ommission will hinder my performance.
+
+Zach - I learned a lot of new technologies just to make this project work.  I had previous experience with Java and SQL, but I never used DBeaver or Postman, or knew anything about three-layered architecture.  I already feel much more comfortable with these new concepts, but I need to work a little more with them so I can confidently use them in future projects.
+
+When it comes to the coding for the project, I really learned about the importance of Logging, especially when debugging the application.  Using logger statements inside conditionals really simplified the debugging process.  It was much easier to find logger messages than simple System.out.println() messages, and the logs persisted so I could refer to them.  
+
+The part of the project that I almost completely neglected was the Kanban board.  I consider this to be my greatest mistake/regret.  Even though the project was completed, in hindsight I realize that I was kind of all over the place, just jumping from one function to another without really thinking.  Going forward in future projects, I’m going to utilize the Kanban board because I feel like it will help keep me organized and focused.  This in turn will help simplify testing and debugging because I will be focused on just one function at a time.
