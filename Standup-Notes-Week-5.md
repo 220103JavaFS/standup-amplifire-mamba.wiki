@@ -5,3 +5,7 @@ Bobby - Got a good amount done on Project 1 over the weekend. We now have full s
 Ivo - I did some work on project1 during the weekend. We also worked together with Zach. I wasn't able to study for QC today.
 
 Zach - Over the weekend I worked on project1 with Ivo and got a lot of work done. We finished almost all the main functionality for the project. I also studied a bit for QC today and took all the quizzes to learn where I need to improve the most.
+
+2/1/22
+
+Bobby - Yesterday was basically dedicated to interviewing and practicing for interviews which fortunately went pretty well. The last major thing to do for the project is to add approval/deny capabilities for the managers in the front end so hopefully will get that implemented today so we can start focusing on the stretch goals over the next two days.
