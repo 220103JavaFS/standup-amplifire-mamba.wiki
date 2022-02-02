@@ -68,6 +68,8 @@ Bobby - (Yesterday) Finally got some good work done on the front end of Project1
 
 Ian - yesterday I worked on the DAO and test layers. I implemented the userDAO and wrote test for it. Today I plan on absorbing the contents of lecture and write tests for the Login Service on Project 1. This will be a good opportunity for me to learn about mockito. 
 
+Mahad - Yesterday me and my partner worked on the front-end of our Project1. We've constructed a good foundation of webpages to build off of. Today, I hope to do some testing and see what new functionalities Bobby has added to the back end so far.
+
 1/28/2022
 
 Ivo - Yesterday I attended the lectures and demos on Docker containers and EC2. My container builds were very, very slow and I was not able to do all the procedures as Tim was demonstrating them. I am looking forward to the weekend to finally get some work done on project1 - so far Zach has carried the whole burden.
@@ -77,3 +79,5 @@ Bobby - (Yesterday) Figured it would be best to finish the service layer during 
 Zach - Yesterday after the lectures I worked more on the front end of my project. I had issues with the browser rejecting my fetch request because of CORS policies. I fixed it by including a few select headers in the context object in my controller. I also incorporated a CSS, primarily to make certain HTML elements hidden when the web page first starts up. Going into the weekend, I'm going to work on the project with Ivo.
 
 Ian - Yesterday I wrote the test for the Login Service. the tests failed, but it seems to be from a nullPointerException who trying to retrieve and decrypt the password. I'm unfamiliar with the encryption service that was used so I'm taking it back to my group members who know better, for advice. Today and over the weekend I plan on getting that bug worked out, asking my project members for feedback on my service layer, then working on the controller layer. 
+
+Mahad - Yesterday after looking at the Mockito testing done in our project1, I realized I wanted to learn more about Mocking and testing to be able to utilize it more efficiently. Also, I was able to resolve the Git issues I was having and corruption with my IDE so hopefully, if we are given time today to work on our projects, I will be able to be a pilot and actually implement some mocking and testing. 
