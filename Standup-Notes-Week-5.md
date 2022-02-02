@@ -6,8 +6,12 @@ Ivo - I did some work on project1 during the weekend. We also worked together wi
 
 Zach - Over the weekend I worked on project1 with Ivo and got a lot of work done. We finished almost all the main functionality for the project. I also studied a bit for QC today and took all the quizzes to learn where I need to improve the most.
 
+Mahad - After doing some extensive testing and mocking on friday with Bobby, I was able to get a better idea of how everything in the back-end is mingling with everything in the front-end. Did some front end implementation and met up with Bobby on Sunday to compare our work. I also spent a good amount of time studying for QC and I will hope to do well on that today. 
+
 2/1/22
 
 Bobby - Yesterday was basically dedicated to interviewing and practicing for interviews which fortunately went pretty well. The last major thing to do for the project is to add approval/deny capabilities for the managers in the front end so hopefully will get that implemented today so we can start focusing on the stretch goals over the next two days.
 
 Zach - Yesterday I got a lot of work done on the project with Ivo. All the major functionality is included, and now we mostly just need to refactor code to make it RESTful. My QC interview didn't go very well. I got asked a lot of questions about Linux that I was not prepared for, so I learned a lot about where I need to focus my studies. Today, either after work or while Tim is in meetings, I'm going to put the finished touches on the project with Ivo and do a bit of studying on Linux and Linux commands.
+
+Mahad - Yesterday was an intense QC because of the fact we were expected to be able to explain all the material since week 2. I feel as though I definitely did better than my last QC interview, but I still have to work on my terminology. I was hoping to get more work done on my side so we could've started some stretch goals or testing today, but unfortunately I had a tough time pulling Bobby's code and updating it with my code. This took longer than I expected, but I hope to finish the functionality to create a new reimbursement request and approve requests by tonight. I am also looking forward to learning about Angular today; I have had a peek on what kind of functionality it can add to an application to make it much more sleek, so pretty excited to learn about that. 
