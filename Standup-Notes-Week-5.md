@@ -19,3 +19,5 @@ Mahad - Yesterday was an intense QC because of the fact we were expected to be a
 2/2/22
 
 Bobby - (yesterday) started learning about angular and node.js which were actually really interesting. I'd like to play around with them a little bit more and even potentially transfer our Project1 to an angular project and see if I can move it over to an EC2. (today) The "meat and bones" of the project is done so today I want to try and work on some of the stretch goals today and then tomorrow try and work on the presentation aspect of the project.
+
+Mahad - Yesterday we were introduced to Angular and I was able to see how it can assist in making the front-end application more sleek and have the entire application run on a single page instead of having to load through multiple web pages. I also had a tough time understanding what my partner (Bobby) implemented in the Java application so I spent a good portion of yesterday trying to understand that and so today I will be focusing on implementing the front-end functionality of creating and approving requests on my Project1. I am also looking forward to learning more about Angular today. 
