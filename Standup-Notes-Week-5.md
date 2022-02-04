@@ -29,3 +29,9 @@ Zach - Yesterday I put the finishing touches on Project1. I implemented the last
 Ivo - Yesterday I had trouble with the Angular exercise Time gave us. After lectures I pulled our group's project from github. I ran "npm install" and the "add @bootstrap..." commands. The when i tried "ng serve -o" it loaded a blank page in the browser. I saw how the others did their tasks and tried mimicking and adding my inputs. So far I'm stuck. Today hopefully I'll be able to figure this out. I also tried to see the "professional portfolio" section on Revature Connect, but there was no menu available under my profile. I sent an inquiry to support
 
 Zach - Yesterday I learned more about Angular and Dependency Injection. I was impressed with how modular Angular could be. After work, I looked at my Project1 and did some refactoring, primarily in the DAO layer. I didn't really work to speed anything up; I just got rid of a lot of redundant code and made the DAO layer easier to maintain/debug. Tonight, I might take one final look at the project and if I think of any small functionalities I can implement, I might work on that.
+
+Bobby - Yesterday I added a little more front-end functionality to the project. Today I'm going to try and put the finishing touches on the project.
+
+2/4/2022
+
+Bobby - Yesterday was dedicated to finishing up the project and working on the presentation. Truth be told I skimped on the lectures for the day so I'm going to need to go back and re-go over it. Over the weekend I'm going to totally re-go over all of the lectures from this week as I was a little distracted with trying to finish the project and some other things.
