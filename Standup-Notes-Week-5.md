@@ -30,6 +30,10 @@ Ivo - Yesterday I had trouble with the Angular exercise Time gave us. After lect
 
 Zach - Yesterday I learned more about Angular and Dependency Injection. I was impressed with how modular Angular could be. After work, I looked at my Project1 and did some refactoring, primarily in the DAO layer. I didn't really work to speed anything up; I just got rid of a lot of redundant code and made the DAO layer easier to maintain/debug. Tonight, I might take one final look at the project and if I think of any small functionalities I can implement, I might work on that.
 
+Bobby - Yesterday I added a little more front-end functionality to the project. Today I'm going to try and put the finishing touches on the project.
+
 2/4/2022
+
+Bobby - Yesterday was dedicated to finishing up the project and working on the presentation. Truth be told I skimped on the lectures for the day so I'm going to need to go back and re-go over it. Over the weekend I'm going to totally re-go over all of the lectures from this week as I was a little distracted with trying to finish the project and some other things.
 
 Ivo - Yesterday after lectures I tried to catch up on the Angular material. Today and over the weekend I would like to experiment connecting our project backend to an Angular front end.
