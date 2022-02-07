@@ -1,0 +1,3 @@
+2/7/2022
+
+Ivo - during the weekend i reviewed the Angular lecture notes as well as the demo example codes. Although I now think that I understand how things work I have still not managed to apply Angular to project1.

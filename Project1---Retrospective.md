@@ -7,3 +7,5 @@ I did try to grasp the full picture of our project. But unfortunately I misunder
 regardless, I felt like I had made the right choice, I had balanced doing menial tasks with working on my confusion. This way I could say that I contributed to the project (through tests, but also in the DAO, and in a service layer that had to be deleted), and was willing to take the guidance of my peers, while also saying that when I sense a problem I an willing to put in the work to root out what my misgivings are so that they can be addressed (a disposition that I hope pays more dividends with experience). 
 
 But I did learn how to use attributes to create user roles as well as how to set up a registration service. 
+
+Ivo - my contribution to project1 was not very substantial. I basically connected the front end to the backend to show and resolve requests. I did that with a lot of errors which Zach had to debug. I learned some things that I had missed in project0 - shuch as using the logger (exteremely useful) and working with coockies.
