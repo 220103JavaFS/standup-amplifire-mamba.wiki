@@ -3,3 +3,7 @@
 Ivo - during the weekend i reviewed the Angular lecture notes as well as the demo example codes. Although I now think that I understand how things work I have still not managed to apply Angular to project1.
 
 Bobby - Over the weekend I played a little bit of catchup on last week's notes, going through some of the Angular examples again. Today I'm going to work with the group on setting up a game plan for our Project2, as well as taking notes in the lectures.
+
+2/8/2022
+
+Bobby - Yesterday I set up the repositories for Project2 and initialized a KanBan board for each of them. Before diving into actual work on the project, I wanted to make sure that we set up a pipeline with Jenkins to an EC2. I was able to get Jenkins working, however, our .gitignore file is configured to ignore .jar files so I need to remove that (as we want to build externally and just push the .jar file)
