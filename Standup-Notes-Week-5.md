@@ -46,4 +46,6 @@ Bobby - Yesterday was dedicated to finishing up the project and working on the p
 
 Ivo - Yesterday after lectures I tried to catch up on the Angular material. Today and over the weekend I would like to experiment connecting our project backend to an Angular front end.
 
-Ian - Yesterday we cleaned up the project and I'm really proud of the work we did. Today WE PRESENT. Over the weekend I am going to have to catch up on a lot. Quizzes, lectures and project retrospectives, oh my. 
+Ian - Yesterday we cleaned up the project and I'm really proud of the work we did. Today WE PRESENT. Over the weekend I am going to have to catch up on a lot. Quizzes, lectures and project retrospectives, oh my.
+
+Zach - Yesterday I put the finishing touches on the Project and went over what to present with Ivo. Today I'm going to present the project with Ivo, and afterwards, I'm going to decompress and relax. Over the weekend I'm going to do some studying and mess around in Angular to become more comfortable with it.
