@@ -16,4 +16,12 @@ Zach - Yesterday, while waiting for our QC interviews, my team set up the reposi
 
 Ivo - Last night i re-watched the videos on building a docker image. By the time I eached the Jenkings videos it was too lake as i had already spent a good half hour searching for my .pem file.
 
-Mahad - Yesterday, our team had set up our project2 repositories and also the Kanban board on GitHub. We went in and decided for everyone to set up their Jenkins and Docker on their EC2s and set up webhooks. Today we will continue with the webhooks and also think about starting some actual code. 
+Mahad - Yesterday, our team had set up our project2 repositories and also the Kanban board on GitHub. We went in and decided for everyone to set up their Jenkins and Docker on their EC2s and set up webhooks. Today we will continue with the webhooks and also think about starting some actual code.
+
+2/9/2022
+
+Bobby - Figured out how to automatically push the frontend repository from Jenkins into an S3 bucket. Unfortunately (as is the case with the backend) our EC2's can't handle building the project inside of them. As a stop gap, decided to set up Jenkins pipelines on my own PC as opposed to the EC2. Unfortunately I can't set up a git webhook to something on my PC because I don't have a public IP address (only my router does) but what I CAN do is go into Jenkins, manually click the build button, and have it pull the repository from gitHub, build it, and push the finished product to my EC2 and S3.
+
+2/10/2022
+
+Bobby - Yesterday I completed a bare bones version of a log in page using an angular component. I also created a "currentUser" service that can be used to hold information on the user who logs in (such as username, highscores, etc.) that can be shared between different components in the application that need them. Today I'm going to investigate how much a more powerful EC2 would cost (may just create one for this project and delete it before the month is over).
