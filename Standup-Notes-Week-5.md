@@ -40,6 +40,8 @@ Bobby - Yesterday I added a little more front-end functionality to the project. 
 
 Ian - Yesterday's project was really helpful to understanding how to use Angular. I was only the tip of the iceberg, but it got my hand on the code and seeing how to add components, which was really useful. I even experimented with creating a *ngfor loop. Today I am going to stay and plan out the presentation with my group members and clear up any loose ends on the project. 
 
+Mahad - Yesterday I had worked on the front-end functionality and trying to interact with the server. I will spend more time today trying to crack down on that and trying to understand the changes that Bobby had made to the back-end. I am also looking forward to learning more about Angular and seeing how it can make my next project a hit. 
+
 2/4/2022
 
 Bobby - Yesterday was dedicated to finishing up the project and working on the presentation. Truth be told I skimped on the lectures for the day so I'm going to need to go back and re-go over it. Over the weekend I'm going to totally re-go over all of the lectures from this week as I was a little distracted with trying to finish the project and some other things.
@@ -49,3 +51,5 @@ Ivo - Yesterday after lectures I tried to catch up on the Angular material. Toda
 Ian - Yesterday we cleaned up the project and I'm really proud of the work we did. Today WE PRESENT. Over the weekend I am going to have to catch up on a lot. Quizzes, lectures and project retrospectives, oh my.
 
 Zach - Yesterday I put the finishing touches on the Project and went over what to present with Ivo. Today I'm going to present the project with Ivo, and afterwards, I'm going to decompress and relax. Over the weekend I'm going to do some studying and mess around in Angular to become more comfortable with it.
+
+Mahad - Yesterday I had spent a whole lot of time getting the functionality to Approve/deny requests and create new requests, but for some reason I was getting stuck somewhere that I had no idea how to figure out. I had asked Bobby for help and he so graciously finished that functionality for me and we worked on our presentation together. 
