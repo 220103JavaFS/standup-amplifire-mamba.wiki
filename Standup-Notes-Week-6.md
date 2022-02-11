@@ -25,3 +25,7 @@ Bobby - Figured out how to automatically push the frontend repository from Jenki
 2/10/2022
 
 Bobby - Yesterday I completed a bare bones version of a log in page using an angular component. I also created a "currentUser" service that can be used to hold information on the user who logs in (such as username, highscores, etc.) that can be shared between different components in the application that need them. Today I'm going to investigate how much a more powerful EC2 would cost (may just create one for this project and delete it before the month is over).
+
+2/10/2022
+
+As the lack of my wikis for the past couple of days reveals, I haven't made much progress. On Wednesday evening I managed to connect our project2 backend repo to an EC2 with a webhook. Yesterday evening I tried mimiking Tim's code from the SpringData example but althogh I think I took his code verbatim and adapted it to the pokemon exercise, I am not able to make a connection to the RDS. As to the Angular frontend I am as a whole clueless. With Bobby's help I managed to deduce that we should have two tables - "pokemons" and "trainers" and that's about it.
