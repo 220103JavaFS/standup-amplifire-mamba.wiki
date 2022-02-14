@@ -1,6 +1,6 @@
 02/14/2022 (Alphabetical, descending) 
 
-Bobby - 
+Bobby - The group met on Saturday and was able to make some design decisions which we hadn't figured out yet which was important. During this session I created a user class in the backend with associated repository (spring bean), service class and controller class for it. I also took some time on Sunday to mess around with the question and category classes/service that Zach had created in the front end. Was finally able to poll the JService API from our front end, get some categories and questions and then display them in a table on our test component page. Today I'm going to study for QC and then start creating the "Practice Mode" controller for the front end.
 
 Mahad - 
 
