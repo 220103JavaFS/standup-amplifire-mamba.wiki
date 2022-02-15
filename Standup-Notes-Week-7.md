@@ -6,7 +6,7 @@ Mahad -
 
 Ian - Over the weekend the gang got together and we typed out our back end, using navigator pilot. I was unable to take a turn as pilot because my computer was running slow. This was a major blocker. My group members suggested that I should check my Task Manager, and the problem was the virtual machine I was running. Docker was set to run it on the start-up of my computer. I tried to find way to shut it down, but I was unable to. I ended up changing the setting on my docker desktop to not automatically run it, then I restarted my computer. Today Zack told me the problem was that I was trying to shut it down from within the EC2, the proper way is to shut it down from PowerShell. Regardless, over the weekend I was able to create the unit tests for our service layer using Mockito, and I was able to create a login and logout function. 
 
-Ivo - 
+Ivo - Over the weekend I tried figuring out how the Pokemon exercise works. Was not successful. I also studied for QC
 
 Zach - 
 
@@ -18,7 +18,7 @@ Mahad -
 
 Ian - 
 
-Ivo - 
+Ivo - Yesterday and this morning I continued struggling with the Pokemon exercise. Even though with Bobby's help i fixed the XMLHttpRequest error when connecting to my database by including a @CrossOrigin annotation, I am stil getting such an error when connecting to the Pokemon API. Until I understand how these basic things work there is no point to continue forward.
 
 Zach - 
 
