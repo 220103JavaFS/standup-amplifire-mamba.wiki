@@ -30,7 +30,7 @@ Mahad -
 
 Ian - 
 
-Ivo - 
+Ivo - Yesterday towards the end of the day I had a coding cession with Bobby. He showed me some useful things. He suggested that I try to connect the login backend functionality to the frontend. Today I'll be working on that. 
 
 Zach - 
 
