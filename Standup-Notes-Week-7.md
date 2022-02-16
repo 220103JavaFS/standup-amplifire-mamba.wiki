@@ -24,7 +24,7 @@ Zach -
 
 02/16/2022 
 
-Bobby - 
+Bobby - Yesterday worked on linking login functionality between back-end and front-end. Added password encryption to new user creation in the back-end and can successfully log in. Also tried to get pipeline build working in the EC2 but it just seems that the EC2 is too underpowered to actually build. We're going to have to build the project on our own machines and then send the complete build files to the EC2 via github webhooks. Today I'm going to get the current version of our back-end deployed on my EC2.
 
 Mahad - 
 
