@@ -28,14 +28,20 @@ Bobby - Figured out how to automatically push the frontend repository from Jenki
 
 Ian - I set up my S3, but did not tie it to my EC2 or Jenkins. The web-hook process was more involved and I ended up putting that project down. Today, now that I think that the set-up for our project is complete, I plan on building the component of our main game. I need to practice with HTML, CSS, and DOM manipulation in Type Script. Afterwards I hope to graduate to working on the service and models layer. 
 
+Mahad - Yesterday I was able to set up my Jenkins in our EC2, but I had some difficulty setting up the webhooks, even though I believe I set it up correctly. Today I will seek assistance from my team in finishing my webhook and I am looking forward to working on the different components in our project2. 
+
 2/10/2022
 
 Bobby - Yesterday I completed a bare bones version of a log in page using an angular component. I also created a "currentUser" service that can be used to hold information on the user who logs in (such as username, highscores, etc.) that can be shared between different components in the application that need them. Today I'm going to investigate how much a more powerful EC2 would cost (may just create one for this project and delete it before the month is over).
 
 Ian - Yesterday I re-watched some of the lectures from week 2, I am creating the HTML page, and I made some progress in putting that together. But I still need to understand Bootstrap for CSS, I am hoping that I may be able to make a global styling page instead of just one for the game. Today I hope to continue working on that. 
 
+Mahad - Yesterday I finished structuring the register component and I will be implementing some logic to that component today hopefully. 
+
 2/10/2022
 
 As the lack of my wikis for the past couple of days reveals, I haven't made much progress. On Wednesday evening I managed to connect our project2 backend repo to an EC2 with a webhook (thanks to the fact that Bobby was kind enough to share his experience). Yesterday evening I tried mimiking Tim's code from the SpringData example but althogh I think I took his code verbatim and adapted it to the pokemon exercise, I am not able to make a connection to the RDS. As to the Angular frontend I am as a whole clueless. With Bobby's help I managed to deduce that we should have two tables - "pokemons" and "trainers" and that's about it.
 
 Ian - Yesterday, I took the day off to work on our Spring exercise. I got all of the code implemented but I never tested it, so I haven't run the gauntlet of having to debug it. Over the weekend I want to prioritize project 2 and work on my component, and return to the PokeApp after I have working some more on how to put together a proper front end, I think that I will be able to debug it better once I see how to HTTP requests and responses are fed to the view. 
+
+Mahad - Yesterday, I became heavily invested into our Poke Spring exercise because of the fact that it is a mini version of our current project, so it is essential that I understand all of the different moving parts from the exercise. Today, I hope to work on the main game component and at least have it structured out. 
