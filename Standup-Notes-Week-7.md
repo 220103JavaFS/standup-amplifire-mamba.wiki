@@ -2,7 +2,7 @@
 
 Bobby - The group met on Saturday and was able to make some design decisions which we hadn't figured out yet which was important. During this session I created a user class in the backend with associated repository (spring bean), service class and controller class for it. I also took some time on Sunday to mess around with the question and category classes/service that Zach had created in the front end. Was finally able to poll the JService API from our front end, get some categories and questions and then display them in a table on our test component page. Today I'm going to study for QC and then start creating the "Practice Mode" controller for the front end.
 
-Mahad - 
+Mahad - On Saturday, our team met up and banged out the backend and some of the frontend of Project2. Bobby was really impressive when combining Angular with Java and the database and I learned as much as I could from him to implement onto the components I was assigned. I had also finished structuring the main game component and studied the Spring material for QC on Sunday (It was a pretty hard study). 
 
 Ian - Over the weekend the gang got together and we typed out our back end, using navigator pilot. I was unable to take a turn as pilot because my computer was running slow. This was a major blocker. My group members suggested that I should check my Task Manager, and the problem was the virtual machine I was running. Docker was set to run it on the start-up of my computer. I tried to find way to shut it down, but I was unable to. I ended up changing the setting on my docker desktop to not automatically run it, then I restarted my computer. Today Zack told me the problem was that I was trying to shut it down from within the EC2, the proper way is to shut it down from PowerShell. Regardless, over the weekend I was able to create the unit tests for our service layer using Mockito, and I was able to create a login and logout function. 
 
@@ -14,7 +14,7 @@ Zach -
 
 Bobby - 
 
-Mahad - 
+Mahad - I spent most of the time yesterday studying and doing one-ones and QC. I was meant to work on the logic of the main game component, but unfortunately had some severe pain in my mouth that held me back from doing so. Hence, I spent today in the hospital dealing with that. 
 
 Ian - 
 
