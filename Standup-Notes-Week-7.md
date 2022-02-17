@@ -42,7 +42,7 @@ Mahad -
 
 Ian - 
 
-Ivo - 
+Ivo - Yesterday I learned a valuable lesson. When you declare a function in typescript you cannot have a space between the colon and the return type. It took me several hours to realize that, as event binding didn't work.
 
 Zach - 
 
