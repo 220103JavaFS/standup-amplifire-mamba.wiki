@@ -48,7 +48,7 @@ Zach -
 
 02/18/2022 
 
-Bobby - 
+Bobby - Yesterday I worked on styling some of the frontend components with bootstrap as well as finishing (for the most part) statistic tracking functionality. Today I'm going to focus on getting sessions and session attributes working in the back end.
 
 Mahad - 
 
