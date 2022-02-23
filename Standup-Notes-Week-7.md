@@ -16,7 +16,7 @@ Bobby -
 
 Mahad - I spent most of the time yesterday studying and doing one-ones and QC. I was meant to work on the logic of the main game component, but unfortunately had some severe pain in my mouth that held me back from doing so. Hence, I spent today in the hospital dealing with that. 
 
-Ian - 
+Ian - I spent yesterday studying for QC, I went over the notes and completed the quiz to make sure that I was prepared for the questions. I feel comfortable that I was able to answer most with a fair degree of accuracy. With our back pretty much knocked out I turned my attention to the front end. I decided to start work on the main game. I want it to look and feel like Jeopardy. I'm hoping that this will be an opportunity to learn how to effectively data bind, use directives, and integrate this functionality with the service and models layer. To prepare for typing out the code I watched the HTML lectures and and Angular lectures on the file structure of Angular. 
 
 Ivo - Yesterday and this morning I continued struggling with the Pokemon exercise. Even though with Bobby's help i fixed the XMLHttpRequest error when connecting to my database by including a @CrossOrigin annotation, I am stil getting such an error when connecting to the Pokemon API. Until I understand how these basic things work there is no point to continue forward.
 
@@ -28,7 +28,7 @@ Bobby - Yesterday worked on linking login functionality between back-end and fro
 
 Mahad - 
 
-Ian - 
+Ian - Yesterday I feel like I got a good feel for how Angular was structured, up to that point I had no confidence in myself and felt like I had no understanding of how an Angular application worked, but now I know what the files are doing so that is upward momentum. Today I plan on watching more  lectures. I am going to watch the lectures on data binding today and create the HTML page. 
 
 Ivo - Yesterday towards the end of the day I had a coding cession with Bobby. He showed me some useful things. He suggested that I try to connect the login backend functionality to the frontend. Today I'll be working on that. 
 
@@ -40,7 +40,7 @@ Bobby -
 
 Mahad - 
 
-Ian - 
+Ian - Yesterday I created component filled in the HTML page and set up the variables in the ts file, today I plan getting started with the real logic in the ts file. 
 
 Ivo - Yesterday I learned a valuable lesson. When you declare a function in typescript you cannot have a space between the colon and the return type. It took me several hours to realize that, as event binding didn't work.
 
@@ -52,7 +52,7 @@ Bobby - Yesterday I worked on styling some of the frontend components with boots
 
 Mahad - 
 
-Ian - 
+Ian - I feel like I made some real progress yesterday, I set up some extra files that are going to act like a database to store the variables that I need. I think that lay out is looking a lot like a 3 layered architecture, and I'm hoping that I progress will be relatively smooth from here. Over the weekend I plan on finishing the main component so that its ready to present on Monday. I have a lot of pride on the line to make this work. 
 
 Ivo - 
 
