@@ -26,7 +26,7 @@ Zach -
 
 Bobby - Yesterday worked on linking login functionality between back-end and front-end. Added password encryption to new user creation in the back-end and can successfully log in. Also tried to get pipeline build working in the EC2 but it just seems that the EC2 is too underpowered to actually build. We're going to have to build the project on our own machines and then send the complete build files to the EC2 via github webhooks. Today I'm going to get the current version of our back-end deployed on my EC2.
 
-Mahad - 
+Mahad - Yesterday, I spent most of the time dealing with some pain I was enduring. Today I plan to catch up with my team and get back into the project hopefully not too far from where I had left off from. 
 
 Ian - Yesterday I feel like I got a good feel for how Angular was structured, up to that point I had no confidence in myself and felt like I had no understanding of how an Angular application worked, but now I know what the files are doing so that is upward momentum. Today I plan on watching more  lectures. I am going to watch the lectures on data binding today and create the HTML page. 
 
@@ -38,7 +38,7 @@ Zach -
 
 Bobby - 
 
-Mahad - 
+Mahad - Yesterday, I had spent a good amount of time catching up with my team and seeing what new adjustments they had made onto the project. My number one priority was to see what I could do to contribute and luckily there was still the Register component needing to be worked on so I spent yesterday structuring that component and also doing some minor back-end testing with the team. Today I plan on implementing some logic for creating a user in the back-end service along with the front-end service
 
 Ian - Yesterday I created component filled in the HTML page and set up the variables in the ts file, today I plan getting started with the real logic in the ts file. 
 
@@ -50,7 +50,7 @@ Zach -
 
 Bobby - Yesterday I worked on styling some of the frontend components with bootstrap as well as finishing (for the most part) statistic tracking functionality. Today I'm going to focus on getting sessions and session attributes working in the back end.
 
-Mahad - 
+Mahad - Yesterday I had gotten a huge amount of help from Bobby on the user creation logic, he practically did the whole thing because my logic was severely flawed for that method. I seen that he had already pushed the implementation to the branch so I did not bother to update it with mine. Today I plan on working with the update user component and hopefully finish applying the logic to it as well. 
 
 Ian - I feel like I made some real progress yesterday, I set up some extra files that are going to act like a database to store the variables that I need. I think that lay out is looking a lot like a 3 layered architecture, and I'm hoping that I progress will be relatively smooth from here. Over the weekend I plan on finishing the main component so that its ready to present on Monday. I have a lot of pride on the line to make this work. 
 
